@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background -->
+  <rect width="100" height="100" fill="#6366f1" rx="20"/>
+  
+  <!-- Couch/Chair Icon -->
+  <!-- Seat -->
+  <rect x="25" y="50" width="50" height="8" fill="#ffffff" rx="2"/>
+  
+  <!-- Backrest -->
+  <rect x="25" y="35" width="50" height="15" fill="#ffffff" rx="2"/>
+  
+  <!-- Left Armrest -->
+  <rect x="20" y="40" width="8" height="20" fill="#ffffff" rx="2"/>
+  
+  <!-- Right Armrest -->
+  <rect x="72" y="40" width="8" height="20" fill="#ffffff" rx="2"/>
+  
+  <!-- Left Leg -->
+  <rect x="30" y="58" width="4" height="12" fill="#e0e0e0" rx="1"/>
+  
+  <!-- Right Leg -->
+  <rect x="66" y="58" width="4" height="12" fill="#e0e0e0" rx="1"/>
+  
+  <!-- Customization Accent (small palette icon) -->
+  <circle cx="80" cy="25" r="8" fill="#ffffff"/>
+  <circle cx="77" cy="23" r="2.5" fill="#ff6b6b"/>
+  <circle cx="83" cy="23" r="2.5" fill="#4ecdc4"/>
+  <circle cx="80" cy="28" r="2.5" fill="#ffe66d"/>
+</svg>
